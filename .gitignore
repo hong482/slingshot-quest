@@ -6,3 +6,6 @@ profiles/
 native/
 node_modules/
 .DS_Store
+
+# Office 临时文件
+~$*
