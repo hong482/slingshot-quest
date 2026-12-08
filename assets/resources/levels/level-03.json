@@ -1,0 +1,18 @@
+{
+  "id": 3,
+  "name": "吊桥危局",
+  "shots": 5,
+  "starThresholds": { "three": 2, "two": 1 },
+  "blocks": [
+    { "kind": "box", "x": 20, "y": -200, "w": 28, "h": 160, "material": "stone" },
+    { "kind": "box", "x": 420, "y": -200, "w": 28, "h": 160, "material": "stone" },
+    { "kind": "box", "x": 220, "y": -111, "w": 440, "h": 18, "material": "wood" },
+    { "kind": "box", "x": -80, "y": -258, "w": 44, "h": 44, "material": "wood" },
+    { "kind": "box", "x": 520, "y": -258, "w": 44, "h": 44, "material": "wood" }
+  ],
+  "targets": [
+    { "x": 160, "y": -84, "r": 18 },
+    { "x": 220, "y": -84, "r": 18 },
+    { "x": 280, "y": -84, "r": 18 }
+  ]
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>制裁嚣张猪 · Issue 看板</title>
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+        width: 1600px;
+        height: 1240px;
+        overflow: hidden;
+        font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        background: #0f1622;
+        color: #e8eef7;
+        padding: 34px 44px 24px;
+    }
+    .top { display: flex; align-items: flex-end; justify-content: space-between; margin-bottom: 20px; }
+    .title { font-size: 33px; font-weight: 700; letter-spacing: 1px; }
+    .title span { color: #f2b138; }
+    .sub { margin-top: 7px; font-size: 15px; color: #8c9bb0; }
+    .stats { display: flex; gap: 26px; font-size: 15px; color: #9fb0c5; }
+    .stats b { display: block; font-size: 27px; color: #e8eef7; margin-bottom: 2px; }
+    .stats .done b { color: #5df08a; }
+    .stats .doing b { color: #5aa9ff; }
+    .stats .todo b { color: #f2b138; }
+    .board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: start; }
+    .col { background: #151f2e; border: 1px solid #24344a; border-radius: 16px; padding: 14px; }
+    .col-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; padding: 0 4px; }
+    .col-name { font-size: 18px; font-weight: 700; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; display: inline-block; margin-right: 8px; }
+    .count { font-size: 13px; color: #8c9bb0; background: #1d2a3d; padding: 3px 10px; border-radius: 20px; }
+    .card { background: #1b2839; border: 1px solid #2a3b52; border-radius: 11px; padding: 11px 14px; margin-bottom: 9px; }
+    .card-id { font-size: 12px; color: #7f90a6; margin-bottom: 4px; }
+    .card-title { font-size: 15px; font-weight: 700; line-height: 1.4; margin-bottom: 6px; }
+    .card-desc { font-size: 12.5px; color: #9fb0c5; line-height: 1.45; margin-bottom: 7px; }
+    .labels { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tag { font-size: 11px; padding: 2px 8px; border-radius: 20px; }
+    .tag.bug { color: #ff8f8f; background: rgba(255, 90, 90, 0.14); }
+    .tag.p0 { color: #ffd36e; background: rgba(242, 177, 56, 0.14); }
+    .tag.tech { color: #8fc6ff; background: rgba(90, 169, 255, 0.14); }
+    .tag.ux { color: #c7a6ff; background: rgba(160, 110, 255, 0.16); }
+    .tag.docs { color: #8fe3c0; background: rgba(80, 210, 160, 0.14); }
+    .tag.delivery { color: #ffb38f; background: rgba(255, 140, 80, 0.14); }
+    .footer { margin-top: 16px; display: flex; justify-content: space-between; font-size: 12.5px; color: #71839a; }
+    .legend { display: flex; gap: 14px; }
+    .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 6px; }
+</style>
+</head>
+<body>
+    <div class="top">
+        <div>
+            <div class="title">制裁嚣张猪 <span>·</span> Issue 看板</div>
+            <div class="sub">第 4–6 周迭代记录 · 原生微信小游戏 · 看板由本地 HTML 渲染</div>
+        </div>
+        <div class="stats">
+            <div class="done"><b>8</b>已完成</div>
+            <div class="doing"><b>1</b>进行中</div>
+            <div class="todo"><b>3</b>待办</div>
+        </div>
+    </div>
+
+    <div class="board">
+        <div class="col">
+            <div class="col-head">
+                <div class="col-name"><span class="dot" style="background:#f2b138"></span>待办</div>
+                <div class="count">3</div>
+            </div>
+            <div class="card">
+                <div class="card-id">#12</div>
+                <div class="card-title">补 2 位真实用户访谈与试玩记录</div>
+                <div class="card-desc">凑满 3 人；保留原话、截图与处理结论。</div>
+                <div class="labels"><span class="tag p0">P0</span><span class="tag delivery">交付</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#11</div>
+                <div class="card-title">Git 仓库推送并补仓库链接</div>
+                <div class="card-desc">本地初始化 → 首次提交 → 推送远端。</div>
+                <div class="labels"><span class="tag delivery">交付</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#10</div>
+                <div class="card-title">体验版二维码与 60 秒演示视频</div>
+                <div class="card-desc">上传体验版；录制选关→瞄准→击倒→结算。</div>
+                <div class="labels"><span class="tag delivery">交付</span></div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="col-head">
+                <div class="col-name"><span class="dot" style="background:#5aa9ff"></span>进行中</div>
+                <div class="count">1</div>
+            </div>
+            <div class="card">
+                <div class="card-id">#9</div>
+                <div class="card-title">iOS / Android 真机回归</div>
+                <div class="card-desc">重点验证横屏安全区、分页按钮、音频与性能。</div>
+                <div class="labels"><span class="tag p0">P0</span><span class="tag ux">体验</span></div>
+            </div>
+        </div>
+
+        <div class="col">
+            <div class="col-head">
+                <div class="col-name"><span class="dot" style="background:#5df08a"></span>已完成</div>
+                <div class="count">8</div>
+            </div>
+            <div class="card">
+                <div class="card-id">#2</div>
+                <div class="card-title">第 2 页关卡整体下移、无法点击</div>
+                <div class="card-desc">根因 row 用全局序号；改为页内序号 + 回归用例。</div>
+                <div class="labels"><span class="tag bug">Bug</span><span class="tag p0">P0</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#1</div>
+                <div class="card-title">Cocos 工程无法在开发者工具运行</div>
+                <div class="card-desc">报 app.json 缺失；迁移原生小游戏（10 JS / 2300 行）。</div>
+                <div class="labels"><span class="tag tech">技术路线</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#3</div>
+                <div class="card-title">分身鸟落点不可预期</div>
+                <div class="card-desc">改为红/蓝/绿三线瞄准，发射瞬间分 3 只。</div>
+                <div class="labels"><span class="tag ux">体验</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#4</div>
+                <div class="card-title">背景音乐与音效反馈缺失</div>
+                <div class="card-desc">新增 16 秒循环 BGM 与音效/音乐开关。</div>
+                <div class="labels"><span class="tag ux">体验</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#5</div>
+                <div class="card-title">猪形象与体型调整</div>
+                <div class="card-desc">国王猪三阶段、体型最大；铁盔猪掉盔换图。</div>
+                <div class="labels"><span class="tag ux">体验</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#6</div>
+                <div class="card-title">关卡从 5 关扩充到 15 关</div>
+                <div class="card-desc">新增 10 关配置 + 关卡选择分页。</div>
+                <div class="labels"><span class="tag tech">玩法</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#7</div>
+                <div class="card-title">角色素材抠图与版权声明</div>
+                <div class="card-desc">去白底/水印，统一 256px，加入非商业声明。</div>
+                <div class="labels"><span class="tag docs">素材</span></div>
+            </div>
+            <div class="card">
+                <div class="card-id">#8</div>
+                <div class="card-title">README 更新为原生小游戏版</div>
+                <div class="card-desc">补齐运行、玩法、目录、测试与排障。</div>
+                <div class="labels"><span class="tag docs">文档</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div>看板来源：docs/issue-board.html · 按本周期真实迭代整理 · 非 GitHub 界面截图</div>
+        <div class="legend">
+            <span><i style="background:#f2b138"></i>待办</span>
+            <span><i style="background:#5aa9ff"></i>进行中</span>
+            <span><i style="background:#5df08a"></i>已完成</span>
+        </div>
+    </div>
+</body>
+</html>

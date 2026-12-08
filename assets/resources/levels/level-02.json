@@ -1,0 +1,18 @@
+{
+  "id": 2,
+  "name": "双塔工事",
+  "shots": 6,
+  "starThresholds": { "three": 2, "two": 1 },
+  "blocks": [
+    { "kind": "box", "x": 180, "y": -270, "w": 260, "h": 20, "material": "stone" },
+    { "kind": "box", "x": 90, "y": -160, "w": 26, "h": 200, "material": "wood" },
+    { "kind": "box", "x": 270, "y": -160, "w": 26, "h": 200, "material": "wood" },
+    { "kind": "box", "x": 180, "y": -51, "w": 200, "h": 18, "material": "wood" }
+  ],
+  "targets": [
+    { "x": 120, "y": -24, "r": 18 },
+    { "x": 180, "y": -24, "r": 18 },
+    { "x": 240, "y": -24, "r": 18 },
+    { "x": 75, "y": -242, "r": 18 }
+  ]
+}

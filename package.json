@@ -1,0 +1,21 @@
+{
+  "name": "slingshot-quest",
+  "uuid": "2a7d9f1c-6b3e-4c8a-9d5f-1e2b3c4d5e6f",
+  "version": "1.0.0",
+  "description": "2D 弹弓抛射闯关小游戏（Cocos Creator 3.8 / 微信小游戏）",
+  "creator": {
+    "version": "3.8.3"
+  },
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

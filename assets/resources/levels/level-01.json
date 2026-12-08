@@ -1,0 +1,15 @@
+{
+  "id": 1,
+  "name": "试射场",
+  "shots": 4,
+  "starThresholds": { "three": 2, "two": 1 },
+  "blocks": [
+    { "kind": "box", "x": 60, "y": -180, "w": 26, "h": 200, "material": "wood" },
+    { "kind": "box", "x": 180, "y": -180, "w": 26, "h": 200, "material": "wood" },
+    { "kind": "box", "x": 120, "y": -70, "w": 200, "h": 20, "material": "wood" }
+  ],
+  "targets": [
+    { "x": 90, "y": -40, "r": 20 },
+    { "x": 150, "y": -40, "r": 20 }
+  ]
+}

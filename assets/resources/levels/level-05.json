@@ -1,0 +1,23 @@
+{
+  "id": 5,
+  "name": "金字塔",
+  "shots": 8,
+  "starThresholds": { "three": 2, "two": 1 },
+  "blocks": [
+    { "kind": "box", "x": 128, "y": -256, "w": 64, "h": 48, "material": "stone" },
+    { "kind": "box", "x": 192, "y": -256, "w": 64, "h": 48, "material": "wood" },
+    { "kind": "box", "x": 256, "y": -256, "w": 64, "h": 48, "material": "wood" },
+    { "kind": "box", "x": 320, "y": -256, "w": 64, "h": 48, "material": "stone" },
+    { "kind": "box", "x": 160, "y": -208, "w": 64, "h": 48, "material": "wood" },
+    { "kind": "box", "x": 224, "y": -208, "w": 64, "h": 48, "material": "stone" },
+    { "kind": "box", "x": 288, "y": -208, "w": 64, "h": 48, "material": "wood" }
+  ],
+  "targets": [
+    { "x": 160, "y": -167, "r": 17 },
+    { "x": 224, "y": -167, "r": 17 },
+    { "x": 288, "y": -167, "r": 17 },
+    { "x": -60, "y": -263, "r": 17 },
+    { "x": 0, "y": -263, "r": 17 },
+    { "x": 60, "y": -263, "r": 17 }
+  ]
+}
